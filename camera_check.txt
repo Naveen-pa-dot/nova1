@@ -1,0 +1,4 @@
+opened=True
+ok=True
+frame_is_none=False
+shape=(480, 640, 3)
